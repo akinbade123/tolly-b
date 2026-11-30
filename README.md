@@ -41,8 +41,9 @@ src/
 
 All product reads and order submissions go through `src/services/api.js`. Set `VITE_API_URL` to switch from the demo data to your API (`GET /products`, `GET /products/:slug`, `GET /categories`, `POST /orders`), keeping the same response shapes as `src/data/products.js`.
 
-## Images
+## Images details 
 
 - All photos are from Unsplash (free licence). Product shots are in `public/images/products`; ingredient, lifestyle and hamper photos are in `public/images`.
 - Every image path is listed once in `src/data/images.js`. Each product's main photo is its `media.photo` in `src/data/products.js`.
 - **To use your own product photos**, save them over the files in `public/images/products` with the same names, or add new files and update the paths in `images.js`.
+
