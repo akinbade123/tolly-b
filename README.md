@@ -10,6 +10,12 @@ npm run dev      # http://localhost:5173
 npm run build    # production build in /dist
 ```
 
+> Don't open `index.html` or `dist/index.html` by double-clicking: browsers block the app's scripts from `file://`, so you get a blank page. Always use `npm run dev` or `npm run preview`.
+
+## Deploying
+
+Run `npm run build` and upload the `dist` folder (or connect the repo to Netlify or Vercel with build command `npm run build` and output folder `dist`). `public/_redirects` (Netlify) and `vercel.json` (Vercel) send every URL to `index.html`, so refreshing a page such as `/shop` works instead of showing a 404.
+
 ## Features
 
 - Home, Shop, Plantain Chips, Groundnuts, Food Hampers, Product Details, Cart, Checkout, About, Contact, Wishlist, Build a Hamper, Privacy/Terms, 404
